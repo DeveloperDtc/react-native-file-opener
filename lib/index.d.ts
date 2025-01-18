@@ -1,2 +1,2 @@
-import { type FileOpener } from './specs/FileOpener.nitro';
-export declare const File: FileOpener;
+import { type FileOpener as FileOpenerType } from './specs/FileOpener.nitro';
+export declare const FileOpener: FileOpenerType;
