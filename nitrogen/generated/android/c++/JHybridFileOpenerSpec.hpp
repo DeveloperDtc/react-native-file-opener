@@ -32,7 +32,7 @@ namespace margelo::nitro::fileopener {
       _javaPart(jni::make_global(jThis)) {}
 
   public:
-    virtual ~JHybridFileOpenerSpec() {
+    ~JHybridFileOpenerSpec() override {
       // Hermes GC can destroy JS objects on a non-JNI Thread.
       jni::ThreadScope::WithClassLoader([&] { _javaPart.reset(); });
     }

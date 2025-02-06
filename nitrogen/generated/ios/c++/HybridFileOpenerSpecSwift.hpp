@@ -39,7 +39,9 @@ namespace margelo::nitro::fileopener {
 
   public:
     // Get the Swift part
-    inline NitroFileOpener::HybridFileOpenerSpec_cxx getSwiftPart() noexcept { return _swiftPart; }
+    inline NitroFileOpener::HybridFileOpenerSpec_cxx& getSwiftPart() noexcept {
+      return _swiftPart;
+    }
 
   public:
     // Get memory pressure

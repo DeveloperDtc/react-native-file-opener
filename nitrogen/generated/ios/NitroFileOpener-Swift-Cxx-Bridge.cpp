@@ -25,7 +25,7 @@ namespace margelo::nitro::fileopener::bridge::swift {
       throw std::runtime_error("Class \"HybridFileOpenerSpec\" is not implemented in Swift!");
     }
   #endif
-    NitroFileOpener::HybridFileOpenerSpec_cxx swiftPart = swiftWrapper->getSwiftPart();
+    NitroFileOpener::HybridFileOpenerSpec_cxx& swiftPart = swiftWrapper->getSwiftPart();
     return swiftPart.toUnsafe();
   }
 

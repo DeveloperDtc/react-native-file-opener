@@ -40,7 +40,7 @@ namespace margelo::nitro::fileopener {
       explicit HybridFileOpenerSpec(): HybridObject(TAG) { }
 
       // Destructor
-      virtual ~HybridFileOpenerSpec() { }
+      ~HybridFileOpenerSpec() override = default;
 
     public:
       // Properties

@@ -9,7 +9,7 @@ import Foundation
 import NitroModules
 
 /// See ``HybridFileOpenerSpec``
-public protocol HybridFileOpenerSpec_protocol: AnyObject {
+public protocol HybridFileOpenerSpec_protocol: HybridObject {
   // Properties
   
 
@@ -18,7 +18,7 @@ public protocol HybridFileOpenerSpec_protocol: AnyObject {
 }
 
 /// See ``HybridFileOpenerSpec``
-public class HybridFileOpenerSpec_base: HybridObjectSpec {
+public class HybridFileOpenerSpec_base {
   private weak var cxxWrapper: HybridFileOpenerSpec_cxx? = nil
   public func getCxxWrapper() -> HybridFileOpenerSpec_cxx {
   #if DEBUG
@@ -34,7 +34,6 @@ public class HybridFileOpenerSpec_base: HybridObjectSpec {
       return cxxWrapper
     }
   }
-  public var memorySize: Int { return 0 }
 }
 
 /**
