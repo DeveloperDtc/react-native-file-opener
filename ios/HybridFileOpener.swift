@@ -3,10 +3,6 @@ import UIKit
 import QuickLook
 
 class HybridFileOpener: HybridFileOpenerSpec {
-    public override var memorySize: Int {
-        return 0
-    }
-    
     public func open(path: String) throws -> Bool {
         let fileURL = URL(fileURLWithPath: path, isDirectory: false)
         

@@ -7,8 +7,6 @@ import com.margelo.nitro.NitroModules
 import androidx.core.content.FileProvider
 
 class HybridFileOpener : HybridFileOpenerSpec() {
-    override val memorySize: Long
-        get() = 0L
 
     private val MIME_TYPES: Map<String, String> = mapOf(
         "txt" to "text/plain",
