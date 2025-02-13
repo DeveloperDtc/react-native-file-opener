@@ -5347,7 +5347,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nitro-codegen@npm:*":
+"nitro-codegen@npm:^0.22.1":
   version: 0.22.1
   resolution: "nitro-codegen@npm:0.22.1"
   dependencies:
@@ -5901,20 +5901,20 @@ __metadata:
     eslint: ^8.57.0
     eslint-config-prettier: ^9.1.0
     eslint-plugin-prettier: ^5.2.1
-    nitro-codegen: "*"
+    nitro-codegen: ^0.22.1
     prettier: ^3.3.3
     react: ^18.3.1
     react-native: ^0.77.0
-    react-native-nitro-modules: "*"
+    react-native-nitro-modules: ^0.22.1
     typescript: ^5.5.4
   peerDependencies:
-    react: "*"
-    react-native: "*"
-    react-native-nitro-modules: "*"
+    react: ^18.3.1
+    react-native: ^0.77.0
+    react-native-nitro-modules: ^0.22.1
   languageName: unknown
   linkType: soft
 
-"react-native-nitro-modules@npm:*, react-native-nitro-modules@npm:^0.22.1":
+"react-native-nitro-modules@npm:^0.22.1":
   version: 0.22.1
   resolution: "react-native-nitro-modules@npm:0.22.1"
   peerDependencies:
