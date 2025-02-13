@@ -101,7 +101,7 @@ public class HybridFileOpenerSpec_cxx {
 
   // Methods
   @inline(__always)
-  public func open(path: std.string) -> bridge.Result_bool_ {
+  public final func open(path: std.string) -> bridge.Result_bool_ {
     do {
       let __result = try self.__implementation.open(path: String(path))
       let __resultCpp = __result
