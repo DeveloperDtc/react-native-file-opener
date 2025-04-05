@@ -1,12 +1,21 @@
-import { Text, View, StyleSheet } from 'react-native';
-import { multiply } from 'react-native-file-opener';
-
-const result = multiply(3, 7);
+import { Alert, Button, StyleSheet, View } from 'react-native';
+import { FileOpener } from 'react-native-file-opener';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Result: {result}</Text>
+      <Button
+        title="open file"
+        onPress={() => {
+          const path = '';
+
+          const canOpen = FileOpener.open(path);
+
+          if (!canOpen) {
+            Alert.alert('Open failed');
+          }
+        }}
+      />
     </View>
   );
 }
