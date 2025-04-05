@@ -1,24 +1,17 @@
 {
-  "$schema": "https://nitro.margelo.com/nitro.schema.json",
-  "cxxNamespace": [
-    "fileopener"
-  ],
+  "cxxNamespace": ["fileopener"],
   "ios": {
-    "iosModuleName": "NitroFileOpener"
+    "iosModuleName": "FileOpener"
   },
   "android": {
-    "androidNamespace": [
-      "fileopener"
-    ],
-    "androidCxxLibName": "NitroFileOpener"
+    "androidNamespace": ["fileopener"],
+    "androidCxxLibName": "fileopener"
   },
   "autolinking": {
     "FileOpener": {
-      "swift": "HybridFileOpener",
-      "kotlin": "HybridFileOpener"
+      "swift": "FileOpener",
+      "kotlin": "FileOpener"
     }
   },
-  "ignorePaths": [
-    "**/node_modules"
-  ]
+  "ignorePaths": ["node_modules"]
 }
