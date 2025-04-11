@@ -5,7 +5,7 @@ React Native file opener của Datacom Vietnam
 ## Installation
 
 ```sh
-npm install @datacomvn/file-opener react-native-nitro-modules
+yarn add @datacomvn/file-opener react-native-nitro-modules
 
 > `react-native-nitro-modules` là bắt buộc vì thư viện này phụ thuộc vào [Nitro Modules](https://nitro.margelo.com/).
 ```

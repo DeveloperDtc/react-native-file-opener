@@ -1,6 +1,6 @@
 {
   "name": "@datacomvn/file-opener",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "React Native file opener of Datacom Vietnam",
   "source": "./src/index.tsx",
   "main": "./lib/module/index.js",
@@ -13,7 +13,7 @@
     "./package.json": "./package.json"
   },
   "files": [
-    "lib",
+    "lib/**/*",
     "android",
     "ios",
     "cpp",
