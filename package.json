@@ -1,9 +1,10 @@
 {
   "name": "react-native-file-opener",
-  "version": "0.1.5",
+  "version": "0.1.0",
   "description": "React Native file opener of Datacom Vietnam",
   "source": "./src/index.tsx",
   "main": "./lib/module/index.js",
+  "types": "./lib/typescript/src/index.d.ts",
   "exports": {
     ".": {
       "types": "./lib/typescript/src/index.d.ts",
@@ -48,14 +49,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DeveloperDtc/react-native-file-opener.git"
+    "url": "git+https://github.dev/DeveloperDtc/react-native-file-opener.git"
   },
-  "author": "duongnv <duongnv.datacom@gmail.com> (https://github.com/DeveloperDtc)",
+  "author": "duongnv <duongthptnt@gmail.com> (https://github.dev/DeveloperDtc)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/DeveloperDtc/react-native-file-opener/issues"
+    "url": "https://github.dev/DeveloperDtc/react-native-file-opener/issues"
   },
-  "homepage": "https://github.com/DeveloperDtc/react-native-file-opener#readme",
+  "homepage": "https://github.dev/DeveloperDtc/react-native-file-opener#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
@@ -79,7 +80,7 @@
     "prettier": "^3.0.3",
     "react": "19.0.0",
     "react-native": "0.78.2",
-    "react-native-builder-bob": "^0.40.0",
+    "react-native-builder-bob": "^0.40.5",
     "react-native-nitro-modules": "^0.25.2",
     "release-it": "^17.10.0",
     "turbo": "^1.10.7",
@@ -160,6 +161,6 @@
   "create-react-native-library": {
     "languages": "kotlin-swift",
     "type": "nitro-module",
-    "version": "0.49.2"
+    "version": "0.49.7"
   }
 }
