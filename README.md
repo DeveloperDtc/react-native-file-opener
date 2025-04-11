@@ -13,19 +13,16 @@ npm install @datacomvn/file-opener react-native-nitro-modules
 ## Usage
 
 ```js
-import { openFile } from '@datacomvn/file-opener';
+import { FileOpener } from '@datacomvn/file-opener';
 
 // Mở file với đường dẫn cụ thể
-const result = await openFile({
-  path: '/path/to/your/file.pdf',
-  mimeType: 'application/pdf'
-});
+const success = FileOpener.open('/path/to/your/file.pdf');
 
 // Kiểm tra kết quả
-if (result.success) {
+if (success) {
   console.log('File đã được mở thành công');
 } else {
-  console.error('Không thể mở file:', result.error);
+  console.error('Không thể mở file');
 }
 ```
 
