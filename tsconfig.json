@@ -2,7 +2,7 @@
   "compilerOptions": {
     "rootDir": ".",
     "paths": {
-      "react-native-file-opener": ["./src/index"]
+      "@datacomvn/file-opener": ["./src/index"]
     },
     "allowUnreachableCode": false,
     "allowUnusedLabels": false,

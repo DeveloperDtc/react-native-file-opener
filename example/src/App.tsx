@@ -1,5 +1,5 @@
 import { Alert, Button, StyleSheet, View } from 'react-native';
-import { FileOpener } from 'react-native-file-opener';
+import { FileOpener } from '@datacomvn/file-opener';
 
 export default function App() {
   return (

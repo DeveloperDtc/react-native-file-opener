@@ -1,6 +1,6 @@
 {
   "name": "@datacomvn/file-opener",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "React Native file opener of Datacom Vietnam",
   "source": "./src/index.tsx",
   "main": "./lib/module/index.js",
@@ -35,7 +35,7 @@
     "!.github"
   ],
   "scripts": {
-    "example": "yarn workspace react-native-file-opener-example",
+    "example": "yarn workspace @datacomvn/file-opener-example",
     "test": "jest",
     "typecheck": "tsc",
     "lint": "eslint \"**/*.{js,ts,tsx}\"",
@@ -89,7 +89,7 @@
     "prettier": "^3.0.3",
     "react": "19.0.0",
     "react-native": "0.78.2",
-    "react-native-builder-bob": "^0.40.5",
+    "react-native-builder-bob": "latest",
     "react-native-nitro-modules": "^0.25.2",
     "release-it": "^17.10.0",
     "turbo": "^1.10.7",
