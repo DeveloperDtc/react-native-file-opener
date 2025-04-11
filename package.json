@@ -1,5 +1,5 @@
 {
-  "name": "react-native-file-opener",
+  "name": "@datacomvn/file-opener",
   "version": "0.1.0",
   "description": "React Native file opener of Datacom Vietnam",
   "source": "./src/index.tsx",
@@ -13,7 +13,6 @@
     "./package.json": "./package.json"
   },
   "files": [
-    "src",
     "lib",
     "android",
     "ios",
@@ -30,7 +29,10 @@
     "!**/__tests__",
     "!**/__fixtures__",
     "!**/__mocks__",
-    "!**/.*"
+    "!**/.*",
+    "!src",
+    "!example",
+    "!.github"
   ],
   "scripts": {
     "example": "yarn workspace react-native-file-opener-example",
@@ -40,16 +42,22 @@
     "clean": "del-cli android/build example/android/build example/android/app/build example/ios/build lib",
     "prepare": "bob build",
     "nitrogen": "nitro-codegen",
-    "release": "release-it"
+    "release": "release-it",
+    "publish:patch": "npm version patch && npm publish",
+    "publish:minor": "npm version minor && npm publish",
+    "publish:major": "npm version major && npm publish"
   },
   "keywords": [
     "react-native",
     "ios",
-    "android"
+    "android",
+    "file-opener",
+    "datacom"
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.dev/DeveloperDtc/react-native-file-opener.git"
+    "url": "https://github.com/DeveloperDtc/react-native-file-opener.git",
+    "directory": "packages/react-native-file-opener"
   },
   "author": "duongnv <duongthptnt@gmail.com> (https://github.dev/DeveloperDtc)",
   "license": "MIT",
@@ -58,7 +66,8 @@
   },
   "homepage": "https://github.dev/DeveloperDtc/react-native-file-opener#readme",
   "publishConfig": {
-    "registry": "https://registry.npmjs.org/"
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
   },
   "devDependencies": {
     "@commitlint/config-conventional": "^19.6.0",
