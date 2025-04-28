@@ -40,12 +40,9 @@
     "typecheck": "tsc",
     "lint": "eslint \"**/*.{js,ts,tsx}\"",
     "clean": "del-cli android/build example/android/build example/android/app/build example/ios/build lib",
-    "prepare": "bob build",
     "nitrogen": "nitro-codegen",
-    "release": "release-it",
-    "publish:patch": "npm version patch && npm publish",
-    "publish:minor": "npm version minor && npm publish",
-    "publish:major": "npm version major && npm publish"
+    "prepare": "bob build",
+    "publish": "npm publish --access public"
   },
   "keywords": [
     "react-native",
