@@ -1,4 +1,4 @@
-package com.fileopener
+package com.margelo.nitro.fileopener
 
 import com.facebook.react.TurboReactPackage
 import com.facebook.react.bridge.NativeModule
