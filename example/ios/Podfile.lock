@@ -3,7 +3,7 @@ PODS:
   - DoubleConversion (1.1.6)
   - fast_float (6.1.4)
   - FBLazyVector (0.78.2)
-  - FileOpener (0.1.4):
+  - FileOpener (0.1.5):
     - DoubleConversion
     - glog
     - hermes-engine
@@ -30,7 +30,7 @@ PODS:
   - hermes-engine (0.78.2):
     - hermes-engine/Pre-built (= 0.78.2)
   - hermes-engine/Pre-built (0.78.2)
-  - NitroModules (0.25.2):
+  - NitroModules (0.26.2):
     - DoubleConversion
     - glog
     - hermes-engine
@@ -1793,12 +1793,12 @@ SPEC CHECKSUMS:
   DoubleConversion: cb417026b2400c8f53ae97020b2be961b59470cb
   fast_float: 06eeec4fe712a76acc9376682e4808b05ce978b6
   FBLazyVector: e32d34492c519a2194ec9d7f5e7a79d11b73f91c
-  FileOpener: ab37c6abbca98c717badcabaf64f9de6968665cc
+  FileOpener: ad2edb9e9c9f58a5c685813b182be6e5b1957bcd
   fmt: a40bb5bd0294ea969aaaba240a927bd33d878cdd
   glog: eb93e2f488219332457c3c4eafd2738ddc7e80b8
   hermes-engine: 2771b98fb813fdc6f92edd7c9c0035ecabf9fee7
-  NitroModules: 5cc92d3b0baf1124ed8136a015924eea03db912e
-  RCT-Folly: 36fe2295e44b10d831836cc0d1daec5f8abcf809
+  NitroModules: 39248e88212416d858a4f4561cf719c6cc8ef900
+  RCT-Folly: e78785aa9ba2ed998ea4151e314036f6c49e6d82
   RCTDeprecation: be794de7dc6ed8f9f7fbf525f86e7651b8b68746
   RCTRequired: a83787b092ec554c2eb6019ff3f5b8d125472b3b
   RCTTypeSafety: 48ad3c858926b1c46f46a81a58822b476e178e2c
